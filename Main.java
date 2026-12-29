@@ -13,6 +13,10 @@ public class Main {
 		System.out.println("The age is:"+ s.age);
 		System.out.println("The module is:"+ s.module);
 	}
+	public int getAge() {
+		Student s= new Student ();
+		return s.age;
+	}
 	
 
 }
